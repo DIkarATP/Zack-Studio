@@ -1,0 +1,36 @@
+{
+  "id": "CONTENT-20261214-0001",
+  "title": "07 - The Bubble You Can't Pop",
+  "type": "B explainer",
+  "source": "PNAS 2026, doi 10.1073/pnas.2615690123",
+  "format": {"w": 1080, "h": 1920, "fps": 30, "duration_s": 37.9, "lufs": -14},
+  "style_formula": {
+    "palette": "WET LAB: near-black teal base, copper/amber key, cyan annotations, red only for the snap",
+    "key_light": "warm amber area key 45 deg front-left, cyan rim from behind, cool fill 25 %",
+    "view": "AgX - Medium High Contrast, exposure -0.1, compositor bloom",
+    "dof": "macro f/1.6-2.8, focus on the film edge or the specks",
+    "captions": "REFERENCE_12 15.4 (DejaVu Sans Bold 64 px, 78 % height)",
+    "hook_text": "YOU CAN'T / POP THIS, 0-3.0 s, 'CAN'T' yellow"
+  },
+  "voice": {"engine": "kokoro", "voice": "am_fenrir", "speed": 0.94},
+  "beat_map": [
+    {"beat": "hook", "word": 0},
+    {"beat": "grow", "word": 11},
+    {"beat": "plate", "word": 23},
+    {"beat": "switch", "word": 35},
+    {"beat": "cutaway", "word": 40},
+    {"beat": "snap", "word": 53},
+    {"beat": "climb", "word": 57},
+    {"beat": "dye", "word": 80},
+    {"beat": "needle", "word": 93}
+  ],
+  "assets": ["plate", "bubble", "cut", "needle", "lab", "fx"],
+  "status": {
+    "script": "locked 2026-12-14",
+    "scene_plan": "locked",
+    "assets": "built in build.py",
+    "animation": "built in build.py",
+    "voice": "pending",
+    "render": "pending"
+  }
+}
