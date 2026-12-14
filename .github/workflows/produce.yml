@@ -114,7 +114,7 @@ jobs:
           test -s ~/blender-dl/b.tar.xz
 
   render:
-    needs: [plan, blender]
+    needs: [plan, blender, voice]
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:
@@ -136,6 +136,11 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/blender" && tar -xf ~/blender-dl/b.tar.xz -C "$RUNNER_TEMP/blender" --strip-components=1
           echo "BLENDER=$RUNNER_TEMP/blender/blender" >> "$GITHUB_ENV"
+      - name: Download narration timing
+        uses: actions/download-artifact@v4
+        with:
+          name: voice
+          path: projects/${{ inputs.project }}
       - name: Render frames ${{ matrix.start }}-${{ matrix.end }}
         env:
           PROJECT: ${{ inputs.project }}
